@@ -1,14 +1,143 @@
 {
   "schema": 1,
-  "catalogVersion": "initial",
+  "catalogVersion": "4b1bd46a666006c3e92679a29bd6f6ab51e526fc198108e6b2a32c3c561f6916",
   "poses": {
-    "idleFront": {},
-    "idleBack": {},
-    "walkFront": {},
-    "walkBack": {}
+    "idleFront": {
+      "body": {
+        "src": "assets/3752778ae827404da1de491af677004876636f9ef980e4fb14bbdef7597bf591.gif",
+        "x": 171,
+        "y": 266,
+        "w": 260,
+        "z": 0
+      },
+      "forelock": {
+        "src": "assets/ad7ba045597b67a19a2398199f0f7049eb20f50372483519adb64439499f5f06.png",
+        "x": 121,
+        "y": 181,
+        "w": 95,
+        "z": 20
+      },
+      "mane": {
+        "src": "assets/0935550e0c4693405c1eb92749299000c7ad93e4051f7318eeac235abd206c09.png",
+        "x": 162,
+        "y": 239,
+        "w": 131,
+        "z": -7.5
+      }
+    },
+    "idleBack": {
+      "body": {
+        "src": "assets/d8c1e491138d68cb2ea3e062be9c87c26c3890e6a780b5c11a1ef7035934ebb2.png",
+        "x": 171,
+        "y": 264,
+        "w": 275,
+        "z": 0
+      },
+      "forelock": {
+        "src": "assets/f21aa3575aedc603310a35194b365cbea6c052c7d639bb20431635f26c487396.png",
+        "x": 190,
+        "y": 213,
+        "w": 104.58193979933111,
+        "z": 20
+      }
+    },
+    "walkFront": {
+      "body": {
+        "src": "assets/e697d97d418f0c85844efee4fb05b2f6fcac656dd890eceb8809ac03167bb3b4.gif",
+        "x": 171,
+        "y": 266,
+        "w": 260,
+        "z": 0
+      },
+      "mane": {
+        "src": "assets/0935550e0c4693405c1eb92749299000c7ad93e4051f7318eeac235abd206c09.png",
+        "x": 163,
+        "y": 239,
+        "w": 128,
+        "z": -7.5
+      },
+      "forelock": {
+        "src": "assets/ad7ba045597b67a19a2398199f0f7049eb20f50372483519adb64439499f5f06.png",
+        "x": 121,
+        "y": 181,
+        "w": 95,
+        "z": 20
+      }
+    },
+    "walkBack": {
+      "body": {
+        "src": "assets/48ddad7ba8a1f2381b4258cb628660c27f49532c2bae01ee2866144c9b18b8cc.gif",
+        "x": 167,
+        "y": 258,
+        "w": 281,
+        "z": 0
+      },
+      "forelock": {
+        "src": "assets/f21aa3575aedc603310a35194b365cbea6c052c7d639bb20431635f26c487396.png",
+        "x": 190,
+        "y": 213,
+        "w": 104.58193979933111,
+        "z": 20
+      }
+    }
   },
   "menu": {
     "title": "Treinamento de cavalos",
     "description": "Dome seu Haras em três níveis."
+  },
+  "motion": {
+    "walkFront": {
+      "forelock": {
+        "enabled": true,
+        "amplitude": 1,
+        "speed": 3.5
+      },
+      "body": {
+        "enabled": false,
+        "amplitude": 1,
+        "speed": 2
+      },
+      "mane": {
+        "enabled": true,
+        "amplitude": 3,
+        "speed": 3
+      }
+    },
+    "idleFront": {
+      "forelock": {
+        "enabled": true,
+        "amplitude": 1,
+        "speed": 0.5
+      },
+      "body": {
+        "enabled": false,
+        "amplitude": 2,
+        "speed": 2
+      },
+      "mane": {
+        "enabled": true,
+        "amplitude": 2,
+        "speed": 0.5
+      }
+    },
+    "walkBack": {
+      "forelock": {
+        "enabled": true,
+        "amplitude": 1,
+        "speed": 2.5
+      },
+      "body": {
+        "enabled": false,
+        "amplitude": 2,
+        "speed": 2.5
+      }
+    },
+    "idleBack": {
+      "forelock": {
+        "enabled": true,
+        "amplitude": 1,
+        "speed": 0.5
+      }
+    }
   }
 }
