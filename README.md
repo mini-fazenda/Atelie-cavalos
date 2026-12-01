@@ -10,3 +10,6 @@ Cada camada tem src, x, y, w, z. Área de referência 360×440, pés em (180,390
 A integração experimental está na branch feature/treinamento-cavalos do jogo. Não houve teste de navegador ou publicação Pages nesta sessão.
 
 Rascunhos: IndexedDB local, sem token. Em testes, configure Pages para publicar da branch feature/treinamento-cavalos e selecione a mesma branch no editor. Para produção, mescle o código e selecione main. O editor verifica a versão antes de gravar e nunca força a atualização do ref.
+
+## Personalização v3
+Modelos de crina/topete/cauda por ID e quatro poses; animação vertical independente por camada/pose (0–20 px, 0,5–8 Hz). Paleta por camada usa filtro CSS para manter GIFs animados. O jogador só altera após o nível 3; o jogo precisa aceitar mf-haras-customize e persistir a aparência. A edição administrativa segue livre. Catálogo v1 compatível com os assets anteriores.
