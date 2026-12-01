@@ -1,2 +1,10 @@
 # Ateliê de Cavalos
-Editor independente de montarias da Vila da Colheita. Nenhuma imagem de referência incluída.
+Editor separado de montarias da Vila da Colheita. Nenhuma imagem de referência foi enviada.
+- index.html: editor de corpo, crina, topete e cauda por quatro poses, X/Y, escala, profundidade, arrasto e espelhamento de preview.
+- menu.html: menu real embutido via iframe, preview no editor.
+- catalog.json: contrato v1 com poses e textos do menu. O jogo processa saldo e ações; o iframe não tem acesso à economia.
+## Publicação
+Após revisar e mesclar a branch, configure Settings → Pages → Deploy from a branch → main / root. Abra https://mini-fazenda.github.io/Atelie-cavalos/. Envie os próprios PNG/GIF/WebP transparentes. Use Publicar online (GitHub) com token fine-grained Contents read/write limitado a este repositório. O token fica apenas em memória e é descartado no fim. O editor envia assets com nomes SHA-256 e catálogo em um commit na main, sem alterar o código do jogo. A publicação Pages pode ter atraso. Use Exportar projeto como backup local.
+## Contrato
+Cada camada tem src, x, y, w, z. Área de referência 360×440, pés em (180,390). Poses idleFront, idleBack, walkFront, walkBack; camadas body, mane, forelock, tail. Valores de X/Y são centros. Z menor fica atrás. Sem arte, aparece H provisório.
+A integração experimental está na branch feature/treinamento-cavalos do jogo. Não houve teste de navegador ou publicação Pages nesta sessão.

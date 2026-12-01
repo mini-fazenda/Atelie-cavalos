@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "catalogVersion": "initial",
+  "poses": {
+    "idleFront": {},
+    "idleBack": {},
+    "walkFront": {},
+    "walkBack": {}
+  },
+  "menu": {
+    "title": "Treinamento de cavalos",
+    "description": "Dome seu Haras em três níveis."
+  }
+}
