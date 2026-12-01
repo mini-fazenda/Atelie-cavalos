@@ -13,3 +13,6 @@ Rascunhos: IndexedDB local, sem token. Em testes, configure Pages para publicar 
 
 ## Personalização v3
 Modelos de crina/topete/cauda por ID e quatro poses; animação vertical independente por camada/pose (0–20 px, 0,5–8 Hz). Paleta por camada usa filtro CSS para manter GIFs animados. O jogador só altera após o nível 3; o jogo precisa aceitar mf-haras-customize e persistir a aparência. A edição administrativa segue livre. Catálogo v1 compatível com os assets anteriores.
+
+## v4
+Crina, topete e cauda compartilham o arquivo de cada direção; o layout permanece por pose. Catálogos antigos são normalizados (prioridade ao arquivo parado se houver divergência). Corpo: original e quatro recolorações (rosa, branco, preto e amarelo) por matriz de cor que preserva branco neutro. Uma paleta para as três peças de cabelo. Animação vertical por pose e camada via Web Animations API, sem reiniciar ao redesenhar. Ajustar amplitude/velocidade ativa a animação.
