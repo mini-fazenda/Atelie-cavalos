@@ -1,6 +1,5 @@
 {
   "schema": 1,
-  "catalogVersion": "4b1bd46a666006c3e92679a29bd6f6ab51e526fc198108e6b2a32c3c561f6916",
   "poses": {
     "idleFront": {
       "body": {
@@ -23,6 +22,13 @@
         "y": 239,
         "w": 131,
         "z": -7.5
+      },
+      "tail": {
+        "src": "assets/dd496166e2edb5085a27ae3c80c61145722c3a5c17a4cd629d10efcb7bc5774f.png",
+        "x": 240,
+        "y": 284,
+        "w": 59.53661697990927,
+        "z": -10
       }
     },
     "idleBack": {
@@ -36,9 +42,16 @@
       "forelock": {
         "src": "assets/f21aa3575aedc603310a35194b365cbea6c052c7d639bb20431635f26c487396.png",
         "x": 190,
-        "y": 213,
-        "w": 104.58193979933111,
+        "y": 210,
+        "w": 101.58193979933111,
         "z": 20
+      },
+      "tail": {
+        "src": "assets/711a18e71a8de2d3c2ba3778300533dfaf7a350b12c1a77151c717346ce9753a.png",
+        "x": 108,
+        "y": 299,
+        "w": 74.53661697990927,
+        "z": 21.5
       }
     },
     "walkFront": {
@@ -62,6 +75,13 @@
         "y": 181,
         "w": 95,
         "z": 20
+      },
+      "tail": {
+        "src": "assets/dd496166e2edb5085a27ae3c80c61145722c3a5c17a4cd629d10efcb7bc5774f.png",
+        "x": 240,
+        "y": 284,
+        "w": 59.53661697990927,
+        "z": -10
       }
     },
     "walkBack": {
@@ -75,9 +95,16 @@
       "forelock": {
         "src": "assets/f21aa3575aedc603310a35194b365cbea6c052c7d639bb20431635f26c487396.png",
         "x": 190,
-        "y": 213,
-        "w": 104.58193979933111,
+        "y": 210,
+        "w": 101.58193979933111,
         "z": 20
+      },
+      "tail": {
+        "src": "assets/711a18e71a8de2d3c2ba3778300533dfaf7a350b12c1a77151c717346ce9753a.png",
+        "x": 108,
+        "y": 299,
+        "w": 74.53661697990927,
+        "z": 23.5
       }
     }
   },
@@ -101,6 +128,11 @@
         "enabled": true,
         "amplitude": 3,
         "speed": 3
+      },
+      "tail": {
+        "enabled": true,
+        "amplitude": 2,
+        "speed": 4
       }
     },
     "idleFront": {
@@ -118,6 +150,11 @@
         "enabled": true,
         "amplitude": 2,
         "speed": 0.5
+      },
+      "tail": {
+        "enabled": true,
+        "amplitude": 1,
+        "speed": 0.5
       }
     },
     "walkBack": {
@@ -130,6 +167,11 @@
         "enabled": false,
         "amplitude": 2,
         "speed": 2.5
+      },
+      "tail": {
+        "enabled": true,
+        "amplitude": 2,
+        "speed": 3
       }
     },
     "idleBack": {
@@ -137,7 +179,13 @@
         "enabled": true,
         "amplitude": 1,
         "speed": 0.5
+      },
+      "tail": {
+        "enabled": true,
+        "amplitude": 1,
+        "speed": 0.5
       }
     }
-  }
+  },
+  "catalogVersion": "4ace9975ffbeb71483acee2caa07f5ed529efc59095d0290060fe254cc0f44b6"
 }
