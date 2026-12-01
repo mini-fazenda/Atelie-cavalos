@@ -16,3 +16,6 @@ Modelos de crina/topete/cauda por ID e quatro poses; animação vertical indepen
 
 ## v4
 Crina, topete e cauda compartilham o arquivo de cada direção; o layout permanece por pose. Catálogos antigos são normalizados (prioridade ao arquivo parado se houver divergência). Corpo: original e quatro recolorações (rosa, branco, preto e amarelo) por matriz de cor que preserva branco neutro. Uma paleta para as três peças de cabelo. Animação vertical por pose e camada via Web Animations API, sem reiniciar ao redesenhar. Ajustar amplitude/velocidade ativa a animação.
+
+## v4.9 — publicação incremental
+O editor carrega o catálogo main pela API pública do GitHub; imagens do editor usam os arquivos da main diretamente. Após publicar, o projeto e a base publicada ficam no IndexedDB. A publicação lê o catálogo mais recente, mescla por pose/camada/modelo e preserva entradas ausentes do rascunho; conflitos de edição simultânea interrompem a publicação, sem sobrescrever. Arquivos/modelos já publicados são protegidos contra remoção no editor; podem ser atualizados ou complementados por novos modelos. Catálogo e assets existentes não são alterados nesta atualização.
