@@ -8,3 +8,5 @@ Após revisar e mesclar a branch, configure Settings → Pages → Deploy from a
 ## Contrato
 Cada camada tem src, x, y, w, z. Área de referência 360×440, pés em (180,390). Poses idleFront, idleBack, walkFront, walkBack; camadas body, mane, forelock, tail. Valores de X/Y são centros. Z menor fica atrás. Sem arte, aparece H provisório.
 A integração experimental está na branch feature/treinamento-cavalos do jogo. Não houve teste de navegador ou publicação Pages nesta sessão.
+
+Rascunhos: IndexedDB local, sem token. Em testes, configure Pages para publicar da branch feature/treinamento-cavalos e selecione a mesma branch no editor. Para produção, mescle o código e selecione main. O editor verifica a versão antes de gravar e nunca força a atualização do ref.
