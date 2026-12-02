@@ -187,5 +187,41 @@
       }
     }
   },
-  "catalogVersion": "4ace9975ffbeb71483acee2caa07f5ed529efc59095d0290060fe254cc0f44b6"
+  "breeds": [
+    {
+      "id": "b586a1d2-7827-4d6a-8af5-0795ca99a3ce",
+      "name": "Poldo cinza",
+      "poses": {
+        "idleFront": {
+          "src": "assets/daaacdb26aee04e36e1c2ecb0800bd2c28bc1c66b4e29d53396a2e21b1cf88fc.gif",
+          "x": 170,
+          "y": 271,
+          "w": 227,
+          "z": 0
+        },
+        "walkFront": {
+          "src": "assets/0f16d96a7ca86a7e16692c316d2f47b13d06ae4cc1cd64648227c8595edeaf6c.gif",
+          "x": 170,
+          "y": 271,
+          "w": 227,
+          "z": 0
+        },
+        "idleBack": {
+          "src": "assets/8a151fb7962d50244cb5bff76c86ffafc1e2e75da53e64e4a81f0993d1acf652.png",
+          "x": 168,
+          "y": 269,
+          "w": 233,
+          "z": 0
+        },
+        "walkBack": {
+          "src": "assets/79e201b58d43dc9b264103fe4211dbb383997a27c4e630eeec2d25527357ea62.gif",
+          "x": 168,
+          "y": 269,
+          "w": 233,
+          "z": 0
+        }
+      }
+    }
+  ],
+  "catalogVersion": "d9dfb7dc086b38fa80dd66b1f70f353df8c4c6813d6cc52aedfdd117b64df545"
 }
