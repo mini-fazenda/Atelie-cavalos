@@ -23,3 +23,7 @@ O editor carrega o catálogo main pela API pública do GitHub; imagens do editor
 ## Raças (v5.0)
 
 O corpo original permanece em `poses`. Raças adicionais são armazenadas em `breeds` (`id`, `name`, `poses`), cada uma com quatro corpos e geometria própria. O editor permite criar ou duplicar, renomear e excluir rascunhos; raças publicadas são protegidas contra exclusão para preservar saves. Envie as quatro poses antes de publicar. O jogador escolhe `breedId` após o treinamento. Cores e peças de cabelo continuam independentes. Projetos antigos e Haras sem `breedId` usam o original. A publicação incremental inclui os assets das raças e mescla por ID.
+
+## Acessórios (v5.2)
+
+Na aba Personalização, crie um modelo de Acessório; em Corpo e partes, envie a frente e as costas. Parado e andando compartilham o arquivo da direção, mas posição, escala, camada e movimento são ajustáveis por pose. A publicação exige as duas direções e preserva modelos anteriores. No jogo, cada acessório custa 500 moedas uma única vez; um modelo equipado por vez, com opção de retirar. O menu usa cartões com miniaturas.
