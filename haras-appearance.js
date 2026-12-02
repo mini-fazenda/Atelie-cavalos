@@ -15,12 +15,15 @@ const idOK=id=>typeof id==='string'&&/^[a-zA-Z0-9_-]{1,64}$/.test(id)&&id!=='bas
 const variants=(data,k)=>Array.isArray(data?.styles?.[k])?data.styles[k]:[];
 const variant=(data,k,id)=>variants(data,k).find(v=>v.id===id);
 const idle=p=>'idle'+(p.endsWith('Back')?'Back':'Front');
-function appearance(raw,data){if(typeof raw==='string'){try{raw=JSON.parse(raw)}catch{raw={}}}const out={styles:{},colors:{body:'natural',hair:'natural'}};const c=raw?.colors||{};if(own(bodyPalette,c.body))out.colors.body=c.body;const hc=c.hair??c.mane??c.forelock??c.tail;if(own(hairPalette,hc))out.colors.hair=hc;for(const k of hair){const id=raw?.styles?.[k];out.styles[k]=id==='base'||(idOK(id)&&variant(data,k,id))?id:'base';}return out;}
-function layer(data,p,k,selection,editing=false){const id=selection?.styles?.[k]||'base';const v=k!=='body'&&id!=='base'?variant(data,k,id):null;if(v){const a=sharedLayer(q=>v.poses?.[q],p,k);if(a||editing)return a||null;}return sharedLayer(q=>data?.poses?.[q]?.[k],p,k);}
+const breeds=data=>Array.isArray(data?.breeds)?data.breeds:[];
+const breed=(data,id)=>breeds(data).find(b=>b.id===id);
+const completeBreed=b=>!!b&&poses.every(p=>!!b.poses?.[p]?.src);
+function appearance(raw,data,editing=false){if(typeof raw==='string'){try{raw=JSON.parse(raw)}catch{raw={}}}const b=breed(data,raw?.breedId);const out={breedId:idOK(raw?.breedId)&&b&&(editing||completeBreed(b))?b.id:'base',styles:{},colors:{body:'natural',hair:'natural'}};const c=raw?.colors||{};if(own(bodyPalette,c.body))out.colors.body=c.body;const hc=c.hair??c.mane??c.forelock??c.tail;if(own(hairPalette,hc))out.colors.hair=hc;for(const k of hair){const id=raw?.styles?.[k];out.styles[k]=id==='base'||(idOK(id)&&variant(data,k,id))?id:'base';}return out;}
+function layer(data,p,k,selection,editing=false){if(k==='body'&&selection?.breedId&&selection.breedId!=='base'){const b=breed(data,selection.breedId);if(b&&(editing||completeBreed(b)))return sharedLayer(q=>b.poses?.[q],p,k);}const id=selection?.styles?.[k]||'base';const v=k!=='body'&&id!=='base'?variant(data,k,id):null;if(v){const a=sharedLayer(q=>v.poses?.[q],p,k);if(a||editing)return a||null;}return sharedLayer(q=>data?.poses?.[q]?.[k],p,k);}
 function motion(raw){const amp=Number(raw?.amplitude),speed=Number(raw?.speed);return {enabled:raw?.enabled===true,amplitude:Number.isFinite(amp)?Math.max(0,Math.min(20,amp)):2,speed:Number.isFinite(speed)?Math.max(.5,Math.min(8,speed)):2};}
 function motionFor(data,p,k){return motion(data?.motion?.[p]?.[k]);}
 function filter(color){return Object.prototype.hasOwnProperty.call(palette,color)?palette[color].filter:'';}
-function assets(data){const a=[];for(const p of poses)for(const k of parts)if(data?.poses?.[p]?.[k])a.push(data.poses[p][k]);for(const k of hair)for(const v of variants(data,k))for(const p of poses)if(v.poses?.[p])a.push(v.poses[p]);return a;}
+function assets(data){const a=[];for(const b of breeds(data))for(const p of poses)if(b.poses?.[p])a.push(b.poses[p]);for(const p of poses)for(const k of parts)if(data?.poses?.[p]?.[k])a.push(data.poses[p][k]);for(const k of hair)for(const v of variants(data,k))for(const p of poses)if(v.poses?.[p])a.push(v.poses[p]);return a;}
 function canCustomize(level){return level===3;}
-root.MFHarasAppearance={poses,parts,hair,palette,hairPalette,bodyPalette,idOK,variants,variant,idle,pair,appearance,layer,motion,motionFor,filter,colorFilter,installFilters,normalizePair,sharedLayer,syncAssets,assets,canCustomize};
+root.MFHarasAppearance={poses,parts,hair,palette,hairPalette,bodyPalette,idOK,breeds,breed,completeBreed,variants,variant,idle,pair,appearance,layer,motion,motionFor,filter,colorFilter,installFilters,normalizePair,sharedLayer,syncAssets,assets,canCustomize};
 })(globalThis);

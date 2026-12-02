@@ -10,7 +10,7 @@ function merge(base,local,latest){const conflicts=[];
   if(same(l,b))return clone(r);
   if(same(l,r))return clone(r);
   if(r===undefined||same(r,b))return clone(l);
-  if(Array.isArray(l)&&Array.isArray(r)&&path.length===2&&path[0]==='styles'){
+  if(Array.isArray(l)&&Array.isArray(r)&&((path.length===2&&path[0]==='styles')||(path.length===1&&path[0]==='breeds'))){
    const bm=new Map((Array.isArray(b)?b:[]).map(v=>[v.id,v])),lm=new Map(l.map(v=>[v.id,v])),rm=new Map(r.map(v=>[v.id,v]));
    return [...new Set([...rm.keys(),...lm.keys()])].map(id=>visit(bm.get(id),lm.get(id),rm.get(id),[...path,id])).filter(Boolean);
   }
@@ -22,7 +22,7 @@ function merge(base,local,latest){const conflicts=[];
  const b=base?clone(base):{},l=clone(local),r=clone(latest);delete b.catalogVersion;delete l.catalogVersion;delete r.catalogVersion;
  // Never replace a whole catalog, pose, style list or metadata object solely because a partial draft was based on it.
  function preserve(b,l,r,path){if(l===undefined)return clone(r);if(isObj(l)&&isObj(r)){const out={};for(const k of new Set([...Object.keys(r),...Object.keys(l)])){if(!safe(k))continue;const v=preserve(isObj(b)?b[k]:undefined,l[k],r[k],[...path,k]);if(v!==undefined)out[k]=v;}return out;}
- if(Array.isArray(l)&&Array.isArray(r)&&path.length===2&&path[0]==='styles'){const bm=new Map((Array.isArray(b)?b:[]).map(v=>[v.id,v])),lm=new Map(l.map(v=>[v.id,v])),rm=new Map(r.map(v=>[v.id,v]));return [...new Set([...rm.keys(),...lm.keys()])].map(id=>preserve(bm.get(id),lm.get(id),rm.get(id),[...path,id])).filter(Boolean);}
+ if(Array.isArray(l)&&Array.isArray(r)&&((path.length===2&&path[0]==='styles')||(path.length===1&&path[0]==='breeds'))){const bm=new Map((Array.isArray(b)?b:[]).map(v=>[v.id,v])),lm=new Map(l.map(v=>[v.id,v])),rm=new Map(r.map(v=>[v.id,v]));return [...new Set([...rm.keys(),...lm.keys()])].map(id=>preserve(bm.get(id),lm.get(id),rm.get(id),[...path,id])).filter(Boolean);}
  return visit(b,l,r,path);}
  const project=preserve(b,l,r,[]);project.catalogVersion=latest.catalogVersion;return {project,conflicts};
 }

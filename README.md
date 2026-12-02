@@ -19,3 +19,7 @@ Crina, topete e cauda compartilham o arquivo de cada direção; o layout permane
 
 ## v4.9 — publicação incremental
 O editor carrega o catálogo main pela API pública do GitHub; imagens do editor usam os arquivos da main diretamente. Após publicar, o projeto e a base publicada ficam no IndexedDB. A publicação lê o catálogo mais recente, mescla por pose/camada/modelo e preserva entradas ausentes do rascunho; conflitos de edição simultânea interrompem a publicação, sem sobrescrever. Arquivos/modelos já publicados são protegidos contra remoção no editor; podem ser atualizados ou complementados por novos modelos. Catálogo e assets existentes não são alterados nesta atualização.
+
+## Raças (v5.0)
+
+O corpo original permanece em `poses`. Raças adicionais são armazenadas em `breeds` (`id`, `name`, `poses`), cada uma com quatro corpos e geometria própria. O editor permite criar ou duplicar, renomear e excluir rascunhos; raças publicadas são protegidas contra exclusão para preservar saves. Envie as quatro poses antes de publicar. O jogador escolhe `breedId` após o treinamento. Cores e peças de cabelo continuam independentes. Projetos antigos e Haras sem `breedId` usam o original. A publicação incremental inclui os assets das raças e mescla por ID.
