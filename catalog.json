@@ -223,5 +223,43 @@
       }
     }
   ],
-  "catalogVersion": "d9dfb7dc086b38fa80dd66b1f70f353df8c4c6813d6cc52aedfdd117b64df545"
+  "styles": {
+    "accessory": [
+      {
+        "id": "49f289ca-417a-401e-9c12-6dec42f54f18",
+        "name": "Gorro natalino",
+        "poses": {
+          "idleFront": {
+            "src": "assets/6a00992bb4846edf99400c87dd78c650c96eb6b537a681be60a4a81219ea06ca.png",
+            "x": 134,
+            "y": 182,
+            "w": 83,
+            "z": 30
+          },
+          "walkFront": {
+            "src": "assets/6a00992bb4846edf99400c87dd78c650c96eb6b537a681be60a4a81219ea06ca.png",
+            "x": 134,
+            "y": 182,
+            "w": 83,
+            "z": 30
+          },
+          "idleBack": {
+            "src": "assets/22d494d086e73f72e8e0c02d6328980003208e095f196e68de5195a8cebed578.png",
+            "x": 200,
+            "y": 183,
+            "w": 80,
+            "z": 30
+          },
+          "walkBack": {
+            "src": "assets/22d494d086e73f72e8e0c02d6328980003208e095f196e68de5195a8cebed578.png",
+            "x": 200,
+            "y": 183,
+            "w": 80,
+            "z": 30
+          }
+        }
+      }
+    ]
+  },
+  "catalogVersion": "d121e11f4be26764b95e98c4c2d0712a1a92ece5deff5e4380c50470688fb8d4"
 }
